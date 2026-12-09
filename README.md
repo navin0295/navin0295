@@ -138,15 +138,9 @@ Image-recognition system that processes live camera feeds with **OpenCV** to sup
 - **B.Tech, Computer Science & Engineering**, Sree Buddha College of Engineering (2021 – 2025)
 
 ---
-
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=navin0295&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=navin0295&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=navin0295&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
